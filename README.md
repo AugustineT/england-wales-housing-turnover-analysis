@@ -4,7 +4,7 @@
 An analysis of regional housing turnover by property type across England and Wales, comparing total dwelling stock against sales transactions.
 
 ## Dashboard Preview
-!(images/Dashboard Preview 1.png)
+![Dashboard Preview](images/dashboard%20preview.png)
 
 ## Key Insights
 - **[Insight 1]:** South West Leads Regional Turnover: The South West has the highest overall turnover rate at 0.107% (2,594 sales across 2,430,250 dwellings), outperforming the national average of 0.086% and leading all regions in Detached (0.103%), Flat (0.090%), and Terraced (0.146%) turnover rates.
